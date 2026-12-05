@@ -1,18 +1,11 @@
 🕘️更新时间,#genre#
-2026-12-05 11:35:40,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
+2026-12-06 02:50:46,url
 
 📺央视频道,#genre#
-CCTV-16,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
-黑龙江卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708854.m3u8
-安徽卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
-重庆卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476918.m3u8
-贵州卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708850.m3u8
-海南卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-河北卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8
 
 🌊港·澳·台,#genre#
 
