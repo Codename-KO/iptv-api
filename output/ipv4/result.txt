@@ -1,11 +1,12 @@
 🕘️更新时间,#genre#
-2026-12-13 10:00:01,url
+2026-12-14 09:46:22,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
 
 📺央视频道,#genre#
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
+吉林卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708844.m3u8
 
 🌊港·澳·台,#genre#
 
