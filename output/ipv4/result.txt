@@ -1,7 +1,8 @@
 🕘️更新时间,#genre#
-2026-12-19 09:12:16,url
+2026-12-19 23:31:14,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 
 📺央视频道,#genre#
+CCTV-5+,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 
 💰央视付费频道,#genre#
 
